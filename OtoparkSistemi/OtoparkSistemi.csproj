@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- Visual Studio'nuzda .NET 8 yoksa burayı net9.0-windows veya net10.0-windows yapabilirsiniz. -->
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>OtoparkSistemi</RootNamespace>
+    <!-- Bilgisayarda daha yeni bir .NET çalışma zamanı varsa uygulama onunla da açılsın. -->
+    <RollForward>LatestMajor</RollForward>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ForceDesignerDpiUnaware>true</ForceDesignerDpiUnaware>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- PostgreSQL bağlantısı için. Visual Studio ilk derlemede paketi internetten indirir. -->
+    <PackageReference Include="Npgsql" Version="8.0.3" />
+  </ItemGroup>
+
+</Project>
